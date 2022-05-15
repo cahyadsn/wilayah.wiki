@@ -17,7 +17,7 @@ Dokumentasi repo **wilayah** (folder /docs)
 ## DATA 
 ### Data Kepmendagri No 050-145 Tahun 2022
 
-[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Permendagri No 58 Tahun 2021  dengan revisi berdasarkan Kepmendagrin No 050-145 Tahun 2022 (wilayah_2022.sql)|data_2022]
+[[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Permendagri No 58 Tahun 2021  dengan revisi berdasarkan Kepmendagrin No 050-145 Tahun 2022 (wilayah_2022.sql)|data_2022]]
 
 ### Data Kepmendagri No 146.1-4717 Tahun 2020
 Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Permendagri No 72 Tahun 2019  dengan revisi berdasarkan KepmendagrinNo 146.1-4717 Tahun 2020 (wilayah_2020.sql)
