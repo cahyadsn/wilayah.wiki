@@ -4,14 +4,15 @@ Kode dan Data Wilayah Administrasi Pemerintahah Indonesia sesuai Permendagri No 
 ## DATABASE
 Kode dan Data Wilayah Pemerintahan Indonesia  dalam database (folder /db):
 - db/**wilayah.sql** data utama, merupakan data terbaru (sesuai Permendagri No. 58 Tahun 2021 - revised by Kepmendagri No.050-145 Tahun 2022)
-- db/**wilayah_2022.sql** sesuai Permendagri No. 58 Tahun 2021 (revised by Kepmendagri No.050-145 Tahun 2022)
-- db/**wilayah_2020.sql** sesuai Permendagri No. 72 Tahun 2019 (revised by Kepmendagri No.146.1-4717 Tahun 2020)
-- db/**wilayah_2018.sql** sesuai Permendagri No 137 tahun 2017
-- db/**wilayah_2016.sql** sesuai Permendagri No 56 Tahun 2015
-- db/**wilayah_level_1_2.sql** sesuai Permendagri No. 58 Tahun 2021 untuk data provinsi dan kab/kota dengan koordinat,timezone dan boundaries
+- db/archive/**wilayah_2022.sql** sesuai Permendagri No. 58 Tahun 2021 (revised by Kepmendagri No.050-145 Tahun 2022)
+- db/archive/**wilayah_2020.sql** sesuai Permendagri No. 72 Tahun 2019 (revised by Kepmendagri No.146.1-4717 Tahun 2020)
+- db/archive/**wilayah_2018.sql** sesuai Permendagri No 137 tahun 2017
+- db/archive/**wilayah_2016.sql** sesuai Permendagri No 56 Tahun 2015
+- db/archive/**wilayah_level_1_2.sql** sesuai Permendagri No. 58 Tahun 2021 untuk data provinsi dan kab/kota dengan koordinat,timezone dan boundaries
 
 Kode dan Data Pulau Indonesia dalam database :
-- db/**pulau_2022.sql** sesuai Permendagri No 58 Tahun 2021 (revised by Kepmendagri No. 050-145 Tahun 2022)
+- db/**pulau.sql** data utama, merupakan data kode pulau terbaru sesuai Kepmendagri No 100.1.1-6117 Tahun 2022
+- db/archive/**pulau_2022.sql** sesuai Permendagri No 58 Tahun 2021 (revised by Kepmendagri No. 050-145 Tahun 2022)
 
 ## APLIKASI
 Contoh aplikasi/penggunaan data (folder /apps)
@@ -20,6 +21,8 @@ Contoh aplikasi/penggunaan data (folder /apps)
 Dokumentasi repo **wilayah** (folder /docs)
 
 ## DATA
+### Data Kepmendagri No 100.1.1-6117 Tahun 2022
+
 ### Data Kepmendagri No 050-145 Tahun 2022
 
 [[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Permendagri No 58 Tahun 2021  dengan revisi berdasarkan Kepmendagrin No 050-145 Tahun 2022 (wilayah_2022.sql)|data_2022]]
