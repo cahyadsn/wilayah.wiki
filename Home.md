@@ -1,5 +1,5 @@
 # WILAYAH
-Kode dan Data Wilayah Administrasi Pemerintahah Indonesia sesuai Permendagri No 58 Tahun 2021 (dgn pembaruan data berdasarkan  Kepmendagri No.050-145 Tahun 2022) dengan PHP+MySQL+AJaX
+Kode dan Data Wilayah Administrasi Pemerintahah Indonesia sesuai  Kepmendagri No.100.1.16117 Tahun 2022 dengan PHP+MySQL+AJaX
 
 ## DATABASE
 Kode dan Data Wilayah Pemerintahan Indonesia  dalam database (folder /db):
