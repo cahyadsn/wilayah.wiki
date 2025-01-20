@@ -22,6 +22,7 @@ Dokumentasi repo **wilayah** (folder /docs)
 
 ## DATA
 ### Data Kepmendagri No 100.1.1-6117 Tahun 2022
+[[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Kepmendagri No 100.1.1.6117 Tahun 2022 (wilayah.sql)|data_2022_1]]
 
 ### Data Kepmendagri No 050-145 Tahun 2022
 
