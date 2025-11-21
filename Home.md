@@ -31,6 +31,7 @@ Data Luas wilayah Indonesia per popinsi dan per kabupaten/kota dalam database
 
 ## APLIKASI
 Contoh aplikasi/penggunaan data (folder /apps)
+[![screenshot](https://github.com/cahyadsn/wilayah/blob/master/apps/img/250525.png?raw=true 'wilayah apps web demo v2.8')](https://wilayah.cahyadsn.com/apps)
 
 ## DOKUMENTASI
 Dokumentasi repo **wilayah** (folder /docs)
@@ -64,3 +65,13 @@ Dokumentasi repo **wilayah** (folder /docs)
 
 [[Database daerah sesuai Permendagri no 56 tahun 2015 (wilayah_2016.sql)|data_2016]]
 
+## DONASI
+- untuk donasi via transfer
+    - Bank BCA Digital (Blu) (501) 000 576 776 186
+    - Bank Jago (542) 5003 5796 1022
+    - Bank Sinarmas (153) 005 462 4719
+    - Bank Syariah Indonesia (BSI) 821-342-5550
+- untuk donasi via PayPal [https://paypal.me/cahyadwiana]
+- untuk donasi via QRIS CAHYADSN ID1022183125288 :
+
+![screenshot](https://github.com/cahyadsn/wilayah/blob/master/docs/qr_code.cahyadsn.png?raw=true 'Donasi via QRIS CAHYADSN')
