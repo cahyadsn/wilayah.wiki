@@ -73,7 +73,7 @@ Kode Pulau berjumlah 9 (sembilan) digit terdiri dari:
 
 ## DATA
 ### Data Kepmendagri No 300.2.2-2430 Tahun 2025
-[[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 (wilayah.sql)|data_2025r]]
+[[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 (wilayah.sql)|data_2025_1]]
 
 ### Data Kepmendagri No 300.2.2-2138 Tahun 2025
 [[Database Data dan Kode Wilayah Administrasi Pemerintahan sesuai Kepmendagri No 300.2.2-2138 Tahun 2025 (wilayah_2025.sql)|data_2025]]
